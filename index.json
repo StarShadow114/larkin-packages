@@ -2,6 +2,23 @@
   "format": "larkin-index",
   "format_version": 1,
   "packages": {
+    "mathx": {
+      "description": "math helpers",
+      "versions": {
+        "1.0.0": {
+          "authors": [
+            "Alice"
+          ],
+          "dependencies": {
+            "textkit": "1.0.0"
+          },
+          "description": "math helpers",
+          "file": "packages/mathx/mathx-1.0.0.lm",
+          "larkin": "0.2.4",
+          "sha256": "24b788df6e27f5ce763b7136dfb023aa8dafedc7d5634ddbd132ff2b2f8e4b59"
+        }
+      }
+    },
     "textkit": {
       "description": "text helpers",
       "versions": {
