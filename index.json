@@ -2,18 +2,20 @@
   "format": "larkin-index",
   "format_version": 1,
   "packages": {
-    "textkit": {
-      "description": "text helpers",
+    "mathx": {
+      "description": "math helpers",
       "versions": {
         "1.0.0": {
           "authors": [
-            "Bob"
+            "Alice"
           ],
-          "dependencies": {},
-          "description": "text helpers",
-          "file": "packages/textkit/textkit-1.0.0.lm",
+          "dependencies": {
+            "textkit": "1.0.0"
+          },
+          "description": "math helpers",
+          "file": "packages/mathx/mathx-1.0.0.lm",
           "larkin": "0.2.4",
-          "sha256": "2aaf67e03969ada83147566750dc865a59f32c36b5adad2bd63c5a679a114601"
+          "sha256": "24b788df6e27f5ce763b7136dfb023aa8dafedc7d5634ddbd132ff2b2f8e4b59"
         }
       }
     }
