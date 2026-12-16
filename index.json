@@ -1,5 +1,21 @@
 {
   "format": "larkin-index",
   "format_version": 1,
-  "packages": {}
+  "packages": {
+    "textkit": {
+      "description": "text helpers",
+      "versions": {
+        "1.0.0": {
+          "authors": [
+            "Bob"
+          ],
+          "dependencies": {},
+          "description": "text helpers",
+          "file": "packages/textkit/textkit-1.0.0.lm",
+          "larkin": "0.2.4",
+          "sha256": "2aaf67e03969ada83147566750dc865a59f32c36b5adad2bd63c5a679a114601"
+        }
+      }
+    }
+  }
 }
