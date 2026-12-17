@@ -33,6 +33,21 @@
           "sha256": "2aaf67e03969ada83147566750dc865a59f32c36b5adad2bd63c5a679a114601"
         }
       }
+    },
+    "vas": {
+      "description": "VirtualASM: virtual assembly inside the Larkin VM for FakeOS, teaching demos and low-level instruction control",
+      "versions": {
+        "1.0.0": {
+          "authors": [
+            "Larkin Contributors"
+          ],
+          "dependencies": {},
+          "description": "VirtualASM: virtual assembly inside the Larkin VM for FakeOS, teaching demos and low-level instruction control",
+          "file": "packages/vas/vas-1.0.0.lm",
+          "larkin": "0.2.4",
+          "sha256": "e7289356db8f420d7e56a3da4fc5dd55945cbeb70051bde084aa8f43bd7f4077"
+        }
+      }
     }
   }
 }
