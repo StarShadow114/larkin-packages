@@ -61,6 +61,16 @@
           "file": "packages/vc784/vc784-1.0.0.lm",
           "larkin": "0.2.5",
           "sha256": "3205cbe453bc48f0c444bd71601fa6426615f1c7113d7635e08908ef41988e64"
+        },
+        "1.0.1": {
+          "authors": [
+            "Larkin Contributors"
+          ],
+          "dependencies": {},
+          "description": "VirtualCPU-VC784: a 4-PE 64-bit virtual CPU core with 16 architectural registers, 78 implementation-defined system registers, exception model and ARM-style TRM",
+          "file": "packages/vc784/vc784-1.0.1.lm",
+          "larkin": "0.2.5",
+          "sha256": "067bb0360b230f81e19a065f8151896a366dfce90ddd324e59384a0686b91888"
         }
       }
     }
