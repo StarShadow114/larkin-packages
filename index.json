@@ -2,6 +2,23 @@
   "format": "larkin-index",
   "format_version": 1,
   "packages": {
+    "lkneural": {
+      "description": "LkNeural: a PyTorch-like neural network library for Larkin (N-D tensors, dynamic autograd graph, layers, optimizers, data loading, serialization, visualization)",
+      "versions": {
+        "1.0.0": {
+          "authors": [
+            "Larkin Contributors"
+          ],
+          "dependencies": {
+            "mathx": "1.1.0"
+          },
+          "description": "LkNeural: a PyTorch-like neural network library for Larkin (N-D tensors, dynamic autograd graph, layers, optimizers, data loading, serialization, visualization)",
+          "file": "packages/lkneural/lkneural-1.0.0.lm",
+          "larkin": "0.2.5",
+          "sha256": "d7ca355d609ad02ec55de60b5215c2c3cc619078edfced73e18aae0e28cdcd46"
+        }
+      }
+    },
     "mathx": {
       "description": "mathx: a real mathematics library for Larkin (elementary, linear algebra, statistics, numerical methods, complex numbers)",
       "versions": {
