@@ -124,6 +124,21 @@
           "sha256": "b4e1c9ee453a8782340e02dd224145dbd79ae3af3b2eb4d37e55338e68485e27"
         }
       }
+    },
+    "wordcutter": {
+      "description": "WordCutter: Chinese-English tokenizer for Larkin (CJK dictionary matching, trainable BPE subwords, mixed-script segmentation, vocab encode/decode)",
+      "versions": {
+        "1.0.0": {
+          "authors": [
+            "Larkin Contributors"
+          ],
+          "dependencies": {},
+          "description": "WordCutter: Chinese-English tokenizer for Larkin (CJK dictionary matching, trainable BPE subwords, mixed-script segmentation, vocab encode/decode)",
+          "file": "packages/wordcutter/wordcutter-1.0.0.lm",
+          "larkin": "0.2.5",
+          "sha256": "f407fd481d50bca6ca2c4d637df7e20d38cdc7affe2bbf1447902943bc530c21"
+        }
+      }
     }
   }
 }
