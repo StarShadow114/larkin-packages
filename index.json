@@ -2,6 +2,21 @@
   "format": "larkin-index",
   "format_version": 1,
   "packages": {
+    "colorful": {
+      "description": "colorful: pure-ASCII ANSI color library for Larkin (16/256/truecolor, styles, named palette, gradients, ASCII art)",
+      "versions": {
+        "1.0.0": {
+          "authors": [
+            "Larkin Contributors"
+          ],
+          "dependencies": {},
+          "description": "colorful: pure-ASCII ANSI color library for Larkin (16/256/truecolor, styles, named palette, gradients, ASCII art)",
+          "file": "packages/colorful/colorful-1.0.0.lm",
+          "larkin": "0.2.5",
+          "sha256": "dc6e33745ab8bdcab29f3dc6503fd58e6e01d520da7e8c38aa51a5f0febc167e"
+        }
+      }
+    },
     "lkneural": {
       "description": "LkNeural: a PyTorch-like neural network library for Larkin (N-D tensors, dynamic autograd graph, layers, optimizers, data loading, serialization, visualization)",
       "versions": {
