@@ -64,7 +64,7 @@
       }
     },
     "textkit": {
-      "description": "text helpers",
+      "description": "textkit: a real text-processing library for Larkin (strings, unicode, encodings, JSON, regex, distances, tokens, formatting, validation)",
       "versions": {
         "1.0.0": {
           "authors": [
@@ -75,6 +75,16 @@
           "file": "packages/textkit/textkit-1.0.0.lm",
           "larkin": "0.2.4",
           "sha256": "2aaf67e03969ada83147566750dc865a59f32c36b5adad2bd63c5a679a114601"
+        },
+        "1.1.0": {
+          "authors": [
+            "Larkin Contributors"
+          ],
+          "dependencies": {},
+          "description": "textkit: a real text-processing library for Larkin (strings, unicode, encodings, JSON, regex, distances, tokens, formatting, validation)",
+          "file": "packages/textkit/textkit-1.1.0.lm",
+          "larkin": "0.2.5",
+          "sha256": "8999fc61ecdaadc1f2250d596104a2d94c6a9a518d0e7c59ca468d227e0afbd6"
         }
       }
     },
