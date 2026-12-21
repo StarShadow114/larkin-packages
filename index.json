@@ -17,6 +17,23 @@
         }
       }
     },
+    "lkdata": {
+      "description": "LkData: columnar DataFrame for Larkin (CSV/JSON IO, filter/sort/group/join, describe, ML bridges)",
+      "versions": {
+        "1.0.0": {
+          "authors": [
+            "Larkin Contributors"
+          ],
+          "dependencies": {
+            "textkit": "1.1.0"
+          },
+          "description": "LkData: columnar DataFrame for Larkin (CSV/JSON IO, filter/sort/group/join, describe, ML bridges)",
+          "file": "packages/lkdata/lkdata-1.0.0.lm",
+          "larkin": "0.2.5",
+          "sha256": "bbbb5cffcba6f406e6166b302eab0d7273267894b4205ff9008aa1bb6ae1f429"
+        }
+      }
+    },
     "lkneural": {
       "description": "LkNeural: a PyTorch-like neural network library for Larkin (N-D tensors, dynamic autograd graph, layers, optimizers, data loading, serialization, visualization)",
       "versions": {
