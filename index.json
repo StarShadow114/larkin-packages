@@ -51,6 +51,24 @@
         }
       }
     },
+    "lkplot": {
+      "description": "LkPlot: pure-terminal charts for Larkin (canvas, axes, line, bar, scatter, histogram, heatmap), colored by colorful",
+      "versions": {
+        "1.0.0": {
+          "authors": [
+            "Larkin Contributors"
+          ],
+          "dependencies": {
+            "colorful": "1.0.0",
+            "textkit": "1.1.0"
+          },
+          "description": "LkPlot: pure-terminal charts for Larkin (canvas, axes, line, bar, scatter, histogram, heatmap), colored by colorful",
+          "file": "packages/lkplot/lkplot-1.0.0.lm",
+          "larkin": "0.2.5",
+          "sha256": "96af85066925552bcc5e7fdcfc62b71675d8d2c1959196f8e64e34922e4be980"
+        }
+      }
+    },
     "mathx": {
       "description": "mathx: a real mathematics library for Larkin (elementary, linear algebra, statistics, numerical methods, complex numbers)",
       "versions": {
